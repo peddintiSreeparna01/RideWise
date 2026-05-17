@@ -1,0 +1,62 @@
+
+package model;
+import model.RideStatus;
+
+
+public class Ride {
+
+    private String id;
+    private Rider rider;
+    private Driver driver;
+    private double distance;
+    private RideStatus status;
+
+    public Ride(String id,
+                Rider rider,
+                Driver driver,
+                double distance,
+                RideStatus status) {
+
+        this.id = id;
+        this.rider = rider;
+        this.driver = driver;
+        this.distance = distance;
+        this.status = status;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public Rider getRider() {
+        return rider;
+    }
+
+    public Driver getDriver() {
+        return driver;
+    }
+
+    public double getDistance() {
+        return distance;
+    }
+
+    public RideStatus getStatus() {
+        return status;
+    }
+
+    public void setStatus(RideStatus rideStatus) {
+        this.status = rideStatus;
+    }
+
+    @Override
+    public String toString() {
+        return "Ride{" +
+                "id='" + id + '\'' +
+                ", rider=" + rider.getName() +
+                ", driver=" + driver.getName() +
+                ", distance=" + distance +
+                ", status=" + status +
+                '}';
+    }
+}
+
